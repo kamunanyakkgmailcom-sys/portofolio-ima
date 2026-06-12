@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ima | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#fdf2ff,#f7f0ff,#fff5f8);
+    color:#333;
+    overflow-x:hidden;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+header{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    position:relative;
+}
+
+.hero{
+    background:rgba(255,255,255,0.4);
+    backdrop-filter:blur(15px);
+    padding:50px;
+    border-radius:30px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.08);
+    max-width:850px;
+}
+
+.profile{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    margin:auto;
+    margin-bottom:20px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:linear-gradient(45deg,#8b5cf6,#ec4899);
+    color:white;
+    font-size:70px;
+    font-weight:bold;
+}
+
+.hero h1{
+    font-size:3rem;
+    color:#7d3cff;
+}
+
+.hero h3{
+    color:#555;
+    margin:10px 0;
+}
+
+.hero p{
+    margin-top:15px;
+    line-height:1.8;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 30px;
+    background:linear-gradient(45deg,#8b5cf6,#ec4899);
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+}
+
+section{
+    padding:80px 0;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.title h2{
+    color:#7d3cff;
+    font-size:2.2rem;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#7d3cff;
+    margin-bottom:10px;
+}
+
+.card p{
+    line-height:1.8;
+}
+
+.timeline{
+    max-width:900px;
+    margin:auto;
+}
+
+.timeline-item{
+    background:white;
+    margin-bottom:20px;
+    padding:25px;
+    border-left:5px solid #8b5cf6;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.05);
+}
+
+.timeline-item h3{
+    color:#7d3cff;
+}
+
+.contact-box{
+    background:white;
+    padding:40px;
+    border-radius:25px;
+    max-width:700px;
+    margin:auto;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    color:#777;
+}
+
+.decor1{
+    position:fixed;
+    width:300px;
+    height:300px;
+    background:#d8b4fe;
+    border-radius:50%;
+    filter:blur(100px);
+    top:-50px;
+    left:-100px;
+    z-index:-1;
+}
+
+.decor2{
+    position:fixed;
+    width:300px;
+    height:300px;
+    background:#f9a8d4;
+    border-radius:50%;
+    filter:blur(100px);
+    bottom:-50px;
+    right:-100px;
+    z-index:-1;
+}
+
+@media(max-width:768px){
+.hero h1{
+font-size:2rem;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="decor1"></div>
+<div class="decor2"></div>
+
+<header>
+<div class="hero">
+
+<div class="profile">I</div>
+
+<h1>Ima</h1>
+<h3>Mahasiswa Teknologi Pakan Ternak</h3>
+
+<p>
+Halo! Saya Ima, mahasiswa Program Studi Teknologi Pakan Ternak Universitas Hasanuddin. Saya memiliki minat dalam bidang nutrisi ternak, teknologi pakan, serta pengembangan peternakan berkelanjutan. Saya senang mempelajari hal-hal baru dan terus mengembangkan kemampuan akademik maupun keterampilan pribadi.
+</p>
+
+<a href="#about" class="btn">Explore More</a>
+
+</div>
+</header>
+
+<section id="about">
+<div class="container">
+
+<div class="title">
+<h2>Tentang Saya</h2>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<h3>Profil</h3>
+<p>
+Nama : Ima<br>
+Jenis Kelamin : Perempuan<br>
+Status : Mahasiswa<br>
+Universitas : Universitas Hasanuddin<br>
+Program Studi : Teknologi Pakan Ternak
+</p>
+</div>
+
+<div class="card">
+<h3>Bio Singkat</h3>
+<p>
+Mahasiswa yang memiliki semangat belajar tinggi, mampu bekerja sama dalam tim, dan aktif mengikuti berbagai kegiatan akademik untuk meningkatkan wawasan serta keterampilan diri.
+</p>
+</div>
+
+<div class="card">
+<h3>Keahlian</h3>
+<p>
+• Microsoft Word<br>
+• Microsoft PowerPoint<br>
+• Komunikasi<br>
+• Kerja Sama Tim<br>
+• Manajemen Waktu<br>
+• Presentasi Akademik
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+
+<div class="title">
+<h2>Aktivitas Akademik</h2>
+</div>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<h3>Praktikum Dasar Peternakan</h3>
+<p>
+Mengikuti kegiatan praktikum untuk memahami dasar-dasar ilmu peternakan dan teknologi pakan ternak.
+</p>
+</div>
+
+<div class="timeline-item">
+<h3>Tugas Kelompok dan Presentasi</h3>
+<p>
+Aktif berpartisipasi dalam diskusi kelompok, presentasi kelas, dan penyusunan laporan akademik.
+</p>
+</div>
+
+<div class="timeline-item">
+<h3>Seminar dan Webinar</h3>
+<p>
+Mengikuti berbagai seminar dan webinar mengenai peternakan, nutrisi ternak, serta pengembangan diri mahasiswa.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+
+<div class="title">
+<h2>Minat dan Keterampilan</h2>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<h3>🐄 Nutrisi Ternak</h3>
+<p>
+Tertarik mempelajari kebutuhan nutrisi ternak untuk meningkatkan produktivitas dan kesehatan hewan.
+</p>
+</div>
+
+<div class="card">
+<h3>🌱 Teknologi Pakan</h3>
+<p>
+Mempelajari pengolahan bahan pakan serta inovasi teknologi dalam bidang peternakan.
+</p>
+</div>
+
+<div class="card">
+<h3>📚 Pengembangan Diri</h3>
+<p>
+Aktif meningkatkan kemampuan komunikasi, kepemimpinan, dan kerja sama tim.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+
+<div class="title">
+<h2>Pendidikan</h2>
+</div>
+
+<div class="card">
+<h3>Universitas Hasanuddin</h3>
+<p>
+Program Studi Teknologi Pakan Ternak<br>
+2025 - Sekarang
+</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<div class="container">
+
+<div class="title">
+<h2>Kontak</h2>
+</div>
+
+<div class="contact-box">
+<h3>Let's Connect ✨</h3>
+
+<p>Email : ima@email.com</p>
+<p>Instagram : @ima</p>
+<p>LinkedIn : Ima</p>
+
+</div>
+
+</div>
+</section>
+
+<footer>
+© 2026 Ima • Designed with 💜
+</footer>
+
+</body>
+  </html>
